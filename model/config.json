@@ -1,0 +1,32 @@
+{
+  "split_sha256": "07a2ca51b7119a1502d3228f3f42f1752526c69c944add431adbd264374efaa5",
+  "produce_names": [
+    "Apple",
+    "Banana",
+    "Bellpepper",
+    "Bitter_Gourd",
+    "Carrot",
+    "Cucumber",
+    "Grape",
+    "Guava",
+    "Jujube",
+    "Kaki",
+    "Lime",
+    "Mango",
+    "Orange",
+    "Papaya",
+    "Peach",
+    "Pear",
+    "Pomegranate",
+    "Potato",
+    "Strawberry",
+    "Tomato",
+    "Watermelon"
+  ],
+  "condition_names": [
+    "fresh",
+    "rotten"
+  ],
+  "image_size": 224,
+  "batch_size": 64
+}
