@@ -1,0 +1,51 @@
+file,produce,condition,original_test_path
+demo_01.jpg,Grape,rotten,Freshness44/Grape_Rotten/Image1031.jpg
+demo_02.jpg,Bitter_Gourd,rotten,Freshness44/Bitter_Gourd_Rotten/IMG_20200825_144551.jpg_0_522.jpg
+demo_03.jpg,Banana,fresh,Freshness44/Banana_Fresh/IMG_8589.JPG
+demo_04.jpg,Carrot,rotten,Freshness44/Carrot_Rotten/rottenCarrot (500).jpg
+demo_05.jpg,Bellpepper,rotten,Freshness44/Bellpepper_Rotten/WhatsApp Image 2020-11-07 at 11.43.16 PM.jpg_0_9468.jpg
+demo_06.jpg,Papaya,fresh,Freshness44/Papaya_Fresh/Image33.jpg
+demo_07.jpg,Grape,rotten,Freshness44/Grape_Rotten/Image1153.jpg
+demo_08.jpg,Strawberry,rotten,Freshness44/Strawberry_Rotten/rottenStrawberry (438)1.jpg
+demo_09.jpg,Apple,fresh,Freshness44/Apple_Fresh/saltandpepper_Screen Shot 2018-06-08 at 5.17.10 PM.jpg
+demo_10.jpg,Kaki,rotten,Freshness44/Kaki_Rotten/Image3603.jpg
+demo_11.jpg,Lime,fresh,Freshness44/Lime_Fresh/IMG_20190902_103720.jpg
+demo_12.jpg,Kaki,fresh,Freshness44/Kaki_Fresh/Image197.jpg
+demo_13.jpg,Jujube,fresh,Freshness44/Jujube_Fresh/FreshJujube (3).jpg
+demo_14.jpg,Watermelon,fresh,Freshness44/Watermelon_Fresh/Image15.jpg
+demo_15.jpg,Kaki,fresh,Freshness44/Kaki_Fresh/Image847.jpg
+demo_16.jpg,Strawberry,fresh,Freshness44/Strawberry_Fresh/freshStrawberry (143)1.jpg
+demo_17.jpg,Orange,rotten,Freshness44/Orange_Rotten/rotated_by_60_Screen Shot 2018-06-12 at 11.24.04 PM.jpg
+demo_18.jpg,Orange,rotten,Freshness44/Orange_Rotten/IMG_20190923_181755_1.jpg
+demo_19.jpg,Strawberry,rotten,Freshness44/Strawberry_Rotten/rottenStrawberry (524)1.jpg
+demo_20.jpg,Bitter_Gourd,rotten,Freshness44/Bitter_Gourd_Rotten/IMG_20200901_181728.jpg_0_1032.jpg
+demo_21.jpg,Bellpepper,fresh,Freshness44/Bellpepper_Fresh/Day3.jpg_0_7077.jpg
+demo_22.jpg,Watermelon,rotten,Freshness44/Watermelon_Rotten/Image429.jpg
+demo_23.jpg,Papaya,rotten,Freshness44/Papaya_Rotten/Image1941.jpg
+demo_24.jpg,Mango,fresh,Freshness44/Mango_Fresh/freshMango (125).jpg
+demo_25.jpg,Peach,rotten,Freshness44/Peach_Rotten/Image4279.jpg
+demo_26.jpg,Cucumber,fresh,Freshness44/Cucumber_Fresh/Image169.jpg
+demo_27.jpg,Peach,fresh,Freshness44/Peach_Fresh/Image1193.jpg
+demo_28.jpg,Pomegranate,rotten,Freshness44/Pomegranate_Rotten/IMG_20190822_085630.jpg
+demo_29.jpg,Tomato,rotten,Freshness44/Tomato_Rotten/Copy of IMG_20200730_170232.jpg_0_6180.jpg
+demo_30.jpg,Pear,fresh,Freshness44/Pear_Fresh/Image705.jpg
+demo_31.jpg,Bitter_Gourd,fresh,Freshness44/Bitter_Gourd_Fresh/IMG_20200822_223837.jpg_0_5576.jpg
+demo_32.jpg,Jujube,rotten,Freshness44/Jujube_Rotten/RottenJujube (124).jpg
+demo_33.jpg,Peach,fresh,Freshness44/Peach_Fresh/Image1185.jpg
+demo_34.jpg,Orange,fresh,Freshness44/Orange_Fresh/saltandpepper_Screen Shot 2018-06-13 at 12.03.17 AM.jpg
+demo_35.jpg,Potato,fresh,Freshness44/Potato_Fresh/freshPotato (260).jpg
+demo_36.jpg,Grape,fresh,Freshness44/Grape_Fresh/Image339.jpg
+demo_37.jpg,Tomato,fresh,Freshness44/Tomato_Fresh/Image237.jpg
+demo_38.jpg,Mango,rotten,Freshness44/Mango_Rotten/rottenMango (369).jpg
+demo_39.jpg,Carrot,fresh,Freshness44/Carrot_Fresh/freshCarrot (466).jpg
+demo_40.jpg,Guava,fresh,Freshness44/Guava_Fresh/IMG_8850.JPG
+demo_41.jpg,Apple,rotten,Freshness44/Apple_Rotten/IMG_20190910_171400.jpg
+demo_42.jpg,Guava,rotten,Freshness44/Guava_Rotten/IMG_20190829_072414_1.jpg
+demo_43.jpg,Bellpepper,fresh,Freshness44/Bellpepper_Fresh/freshPepper (275)1.jpg
+demo_44.jpg,Potato,rotten,Freshness44/Potato_Rotten/rottenPotato (268).jpg
+demo_45.jpg,Lime,rotten,Freshness44/Lime_Rotten/IMG_20190923_183753_1.jpg
+demo_46.jpg,Pear,rotten,Freshness44/Pear_Rotten/Image59.jpg
+demo_47.jpg,Pomegranate,fresh,Freshness44/Pomegranate_Fresh/IMG20200728125432_26988.jpg
+demo_48.jpg,Banana,rotten,Freshness44/Banana_Rotten/Screen Shot 2018-06-12 at 9.09.43 PM.jpg
+demo_49.jpg,Pear,fresh,Freshness44/Pear_Fresh/Image299.jpg
+demo_50.jpg,Cucumber,rotten,Freshness44/Cucumber_Rotten/rottenCucumber (217)1.jpg
