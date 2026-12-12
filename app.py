@@ -183,6 +183,9 @@ STYLES = """
     animation: none !important;
   }
 }
+
+
+
 </style>
 """
 
@@ -222,6 +225,27 @@ def show_prediction(produce_names, condition_names, produce_scores, condition_sc
 
 def main():
     st.set_page_config(page_title="SpoilSpot", page_icon="🍏", layout="wide")
+    st.markdown("""
+    <style>
+    [data-testid="stSidebar"] {
+        display: none !important;
+    }
+    </style>
+    """, unsafe_allow_html=True)
+
+    nav1, nav2 = st.columns(2)
+
+    with nav1:
+        st.page_link("app.py", label="🍏 App", use_container_width=True)
+
+    with nav2:
+        st.page_link(
+            "pages/2_Compare_Images.py",
+            label="🖼️ Compare Images",
+            use_container_width=True
+        )
+
+    st.divider()
     st.markdown(STYLES, unsafe_allow_html=True)
     st.markdown(
         '<header class="spoil-hero"><h1>SpoilSpot</h1>'
